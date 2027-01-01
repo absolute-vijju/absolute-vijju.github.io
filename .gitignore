@@ -1,0 +1,9 @@
+# Private notes and local tools: stay on this Mac, never published
+.DS_Store
+.freebuff/
+.claude/
+TODO.md
+CLAUDE.md
+DEPLOY-GITHUB-PAGES.md
+# Old photo, kept locally only (not used by the site)
+assets/profile-previous.png
